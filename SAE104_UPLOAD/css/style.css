@@ -1,0 +1,53 @@
+/* Styles personnels — structure adaptée du thème Freelancer. */
+:root { --ink:#101d31; --nav:#0b1525; --muted:#52647a; --accent:#62e1cf; --paper:#f3f6fa; --line:#dce4ed; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:#fff; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; display:flex; flex-direction:column; min-height:100vh; line-height:1.65; }
+main { flex:1; }
+a { color:#17665e; }
+a:focus-visible, button:focus-visible { outline:3px solid #e6a62a; outline-offset:3px; }
+.skip-link { position:absolute; left:1rem; top:-5rem; z-index:2000; background:#fff; padding:.75rem; }
+.skip-link:focus { top:1rem; }
+#mainNav { background:var(--nav); padding:1rem 0; border-bottom:1px solid #2a384a; }
+.navbar-brand { display:flex; align-items:center; gap:.65rem; font-size:clamp(.85rem,2vw,1.05rem); font-weight:700; margin-right:.5rem; }
+.brand-mark { display:inline-grid; place-items:center; width:2.2rem; height:2.2rem; border:1px solid #62e1cf; color:var(--accent); border-radius:.5rem; font-size:.8rem; letter-spacing:.08em; }
+#mainNav .nav-link { color:#c2cedd; padding:.5rem .85rem; font-size:.94rem; }
+#mainNav .nav-link:hover,#mainNav .nav-link.active { color:var(--accent); }
+.masthead,.inner-head { background:radial-gradient(ellipse at 90% 20%,#193e50 0%,transparent 55%),linear-gradient(125deg,#101d31,#142942); color:#fff; }
+.masthead { padding:clamp(3.2rem,8vw,7.5rem) 0; }
+.masthead-heading { font-size:clamp(2.1rem,6.1vw,5.5rem); font-weight:800; letter-spacing:-.055em; line-height:1.02; margin:.8rem 0; overflow-wrap:anywhere; }
+.masthead-heading span { color:var(--accent); }
+.masthead-subheading { font-size:clamp(1.05rem,2.4vw,1.55rem); font-weight:650; }
+.eyebrow { font-size:.76rem; font-weight:750; letter-spacing:.12em; color:var(--accent); margin:0 0 .65rem; }
+.eyebrow.ink { color:#17665e; }
+.intro { color:#d5e0eb; max-width:65ch; font-size:1.05rem; }
+.divider-custom { display:flex; gap:.7rem; align-items:center; color:var(--accent); margin:1.3rem 0; }
+.divider-custom span { display:block; width:2.6rem; height:2px; background:var(--accent); }
+.masthead-avatar { width:min(100%,360px); height:auto; }
+.btn { border-radius:.5rem; padding:.65rem 1rem; font-weight:650; }
+.btn-accent { background:var(--accent); color:#0b2628; border:1px solid var(--accent); }
+.btn-accent:hover { background:#a7f4e9; color:#0b2628; border-color:#a7f4e9; }
+.page-section { padding-top:clamp(2.5rem,5vw,4.5rem); padding-bottom:clamp(2.5rem,5vw,4.5rem); }
+.section-title { margin-bottom:2rem; }
+h1,h2,h3 { font-weight:750; letter-spacing:-.025em; line-height:1.25; }
+h2 { font-size:clamp(1.45rem,3vw,2rem); margin-bottom:1rem; }
+.band { background:var(--paper); border-top:1px solid var(--line); }
+.panel { background:white; border:1px solid var(--line); border-radius:1rem; padding:clamp(1.15rem,3vw,2rem); box-shadow:0 8px 24px #10213909; overflow-wrap:anywhere; }
+.panel p { color:var(--muted); }
+.panel p.eyebrow { color:#17665e; }
+.panel h2,.panel h3 { color:var(--ink); }
+.text-link { font-weight:700; text-decoration:none; }
+.text-link:hover { text-decoration:underline; }
+.inner-head { padding:clamp(2.7rem,6vw,5rem) 0; }
+.inner-head h1 { font-size:clamp(2rem,5vw,4rem); margin-bottom:1rem; }
+.entry { padding:1rem 0; border-top:1px solid var(--line); }
+.entry:last-child { padding-bottom:0; }
+pre { background:#101d31; color:#d9f9f4; padding:1rem; border-radius:.6rem; overflow-x:auto; font-size:.9rem; }
+.footer { background:var(--nav); color:#e7edf5; padding:2.5rem 0 1.5rem; }
+.footer a { color:#bfeae5; font-size:.92rem; }
+.footer-sub,.copyright { color:#abb9c9; font-size:.88rem; }
+.copyright { border-top:1px solid #2a384a; }
+/* Trois mises en page : mobile, tablette, grand écran. */
+@media (max-width:767.98px) { .masthead-avatar { max-width:220px; } .navbar-brand { white-space:normal; } }
+@media (min-width:768px) and (max-width:991.98px) { .masthead-avatar { max-width:280px; } .masthead { padding:4.5rem 0; } }
+@media (min-width:992px) { .masthead-avatar { max-width:360px; } }
+@media print { #mainNav,.footer,.skip-link { display:none; } .inner-head { background:white; color:black; padding:1rem 0; } .intro { color:black; } .panel { box-shadow:none; break-inside:avoid; } }

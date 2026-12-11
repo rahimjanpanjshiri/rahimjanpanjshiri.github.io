@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+ <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#90e5d7" stroke-opacity=".11"/></pattern></defs>
+ <rect x="12" y="12" width="336" height="336" rx="34" fill="#0c1d30" stroke="#438e90"/><rect x="12" y="12" width="336" height="336" rx="34" fill="url(#grid)"/>
+ <g fill="none" stroke="#62e1cf" stroke-opacity=".7" stroke-width="2"><path d="M180 64 66 124 66 236 180 296 294 236 294 124Z M66 124 180 180 294 124 M66 236 180 180 294 236 M180 64V296"/><circle cx="180" cy="180" r="91" stroke-dasharray="3 7"/></g>
+ <g fill="#62e1cf"><circle cx="180" cy="64" r="6"/><circle cx="66" cy="124" r="6"/><circle cx="66" cy="236" r="6"/><circle cx="180" cy="296" r="6"/><circle cx="294" cy="236" r="6"/><circle cx="294" cy="124" r="6"/></g>
+ <rect x="112" y="125" width="136" height="110" rx="22" fill="#132d42" stroke="#62e1cf" stroke-width="2"/><text x="180" y="196" font-size="55" font-family="system-ui,sans-serif" text-anchor="middle" font-weight="800" fill="#ecfffb">RB</text>
+ <text x="180" y="325" font-size="10" font-family="monospace" text-anchor="middle" letter-spacing="3" fill="#9cc7ca">NETWORK / SYSTEMS</text>
+</svg>
